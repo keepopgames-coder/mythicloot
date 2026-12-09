@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mythic Loot: Idle RPG - her ganimetin efsanevi olabildiği piksel bir idle RPG</title>
+<meta name="description" content="Mobil için piksel sanatlı bir idle RPG. Sen yokken kahramanın savaşır: altı sınıf, on bölge, zindanlar, 200 katlı kule, Hiçlik Yarığı, arena düelloları, loncalar ve yedi nadirlikte ganimet.">
+<link rel="canonical" href="https://mythicloot.keepopgames.com/tr.html">
+<meta property="og:title" content="Mythic Loot: Idle RPG">
+<meta property="og:description" content="Mobil için piksel sanatlı bir idle RPG. Sen yokken kahramanın savaşır: altı sınıf, on bölge, zindanlar, 200 katlı kule, Hiçlik Yarığı, arena düelloları, loncalar ve yedi nadirlikte ganimet.">
+<meta property="og:image" content="https://mythicloot.keepopgames.com/og.png">
+<meta property="og:url" content="https://mythicloot.keepopgames.com/tr.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://mythicloot.keepopgames.com/">
+<link rel="alternate" hreflang="tr" href="https://mythicloot.keepopgames.com/tr.html">
+<link rel="icon" href="icon.png">
+<link rel="preload" as="image" href="img/hero.webp">
+<style>
+@font-face { font-family: Mythic; src: url(mythic.ttf); font-display: swap; }
+:root { --bg: #140f0b; --bg2: #1d1610; --card: #261d15; --ink: #f1e6cf; --dim: #bba98b; --gold: #e2b24f;
+  --gold2: #ffd479; --line: #4d3a26; --purple: #a46bff; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; overflow-x: hidden; background: var(--bg); color: var(--ink);
+  font: 17px/1.65 "Segoe UI", system-ui, -apple-system, "Noto Sans", sans-serif; }
+img.px, .px { image-rendering: pixelated; image-rendering: crisp-edges; }
+a { color: var(--gold); }
+h1, h2, h3, .btn, .top a.brand, .top nav a { font-family: Mythic, "Segoe UI", sans-serif; font-weight: normal; letter-spacing: .5px; }
+h2 { color: var(--gold); font-size: clamp(30px, 4.2vw, 44px); line-height: 1.1; margin: 0 0 14px; }
+h3 { color: var(--gold2); font-size: 25px; margin: 0 0 6px; line-height: 1.15; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+section { padding: 72px 0; }
+section.alt { background: var(--bg2); }
+.lead { color: var(--dim); max-width: 720px; font-size: 18px; }
+
+.top { position: fixed; inset: 0 0 auto 0; z-index: 20; display: flex; align-items: center; gap: 18px;
+  padding: 10px 22px; background: linear-gradient(#140f0bee, #140f0b00); transition: background .3s; }
+.top.solid { background: #140f0bf2; box-shadow: 0 2px 0 var(--line); }
+.top a.brand { color: var(--ink); text-decoration: none; font-size: 24px; margin-right: auto; }
+.top nav a { color: var(--ink); text-decoration: none; margin-left: 16px; font-size: 21px; opacity: .85; }
+.top nav a:hover { color: var(--gold2); opacity: 1; }
+.top .lang { border: 2px solid var(--line); padding: 0 10px; border-radius: 4px; }
+
+.hero { position: relative; min-height: 100vh; display: flex; flex-direction: column; align-items: center;
+  justify-content: space-between; text-align: center; overflow: hidden; padding: 90px 0 7vh; }
+.hero .bg { position: absolute; inset: 0; background: url(img/hero.webp) center 60% / cover no-repeat;
+  animation: drift 30s ease-in-out infinite alternate; }
+.hero::after { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, #140f0b55 0%, #140f0b00 30%, #140f0bcc 78%, var(--bg) 100%); }
+@keyframes drift { from { transform: scale(1.04); } to { transform: scale(1.12) translate(-2%, 1%); } }
+.hero .in { position: relative; z-index: 1; padding: 0 20px; }
+.hero img.logo { width: min(520px, 84vw); filter: drop-shadow(0 8px 20px #000c); }
+.hero .tag { font-family: Mythic, sans-serif; font-size: clamp(24px, 3.2vw, 34px); margin: 10px 0 2px; text-shadow: 0 2px 6px #000; line-height: 1.2; }
+.hero .sub { color: var(--dim); margin: 0 0 26px; text-shadow: 0 2px 6px #000; }
+.btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.btn { display: inline-block; padding: 10px 26px; font-size: 25px; text-decoration: none; color: #1b120a;
+  background: linear-gradient(var(--gold2), var(--gold)); border: 3px solid #6b4a1c; border-radius: 4px;
+  box-shadow: 0 4px 0 #6b4a1c, 0 8px 18px #0008; transition: transform .12s; }
+.btn:hover { transform: translateY(-2px); }
+.btn.ghost { background: #261d15d9; color: var(--ink); border-color: var(--line); box-shadow: 0 4px 0 #2d2117; }
+.btn.off { cursor: default; opacity: .92; }
+.btn.off:hover { transform: none; }
+
+.feats { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 22px; margin-top: 30px; }
+.feat { background: var(--card); border: 2px solid var(--line); border-radius: 6px; overflow: hidden;
+  transition: border-color .2s, transform .2s; }
+.feat:hover { border-color: var(--gold); transform: translateY(-3px); }
+.feat img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; border-bottom: 2px solid var(--line); }
+.feat div { padding: 16px 18px 20px; }
+.feat p { margin: 0; color: var(--dim); }
+
+.classes { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 18px; margin-top: 28px; }
+.cls { text-align: center; background: var(--card); border: 2px solid var(--line); border-radius: 6px; padding: 16px 10px 18px;
+  background-image: radial-gradient(circle at 50% 42%, #4a3520 0, transparent 62%); }
+.cls .stage { display: flex; align-items: flex-end; justify-content: center; margin-bottom: 8px; height: 243px; }
+.cls .fig { background-repeat: no-repeat; animation: walk .8s steps(8) infinite; animation-play-state: paused; }
+.cls:hover .fig, .cls.go .fig { animation-play-state: running; }
+.cls p { margin: 0; color: var(--dim); font-size: 15px; }
+@keyframes walk { to { background-position: -2280px 0; } }
+
+.zones { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; margin-top: 26px; }
+.zone { position: relative; border: 2px solid var(--line); border-radius: 5px; overflow: hidden; }
+.zone img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+.zone span { position: absolute; left: 0; right: 0; bottom: 0; padding: 18px 10px 6px; font-family: Mythic, sans-serif; font-size: 21px;
+  background: linear-gradient(#0000, #000c); }
+.zone b { color: var(--gold2); font-weight: normal; margin-right: 6px; }
+
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; margin-top: 26px; }
+.gallery a { display: block; position: relative; border: 2px solid var(--line); border-radius: 10px; overflow: hidden; }
+.gallery a:hover { border-color: var(--gold); }
+.gallery img { width: 100%; aspect-ratio: 9/16; object-fit: cover; display: block; transition: transform .3s; }
+.gallery a:hover img { transform: scale(1.04); }
+.box { position: fixed; inset: 0; z-index: 50; background: #050307ee; display: none; align-items: center; justify-content: center;
+  flex-direction: column; padding: 20px; }
+.box.on { display: flex; }
+.box img { max-width: 96vw; max-height: 86vh; border: 3px solid var(--line); border-radius: 8px; }
+.box p { margin: 12px 0 0; color: var(--ink); }
+.box button { position: absolute; background: none; border: 0; color: var(--ink); font: 44px/1 Mythic, sans-serif; cursor: pointer;
+  padding: 14px; }
+.box .x { top: 10px; right: 14px; } .box .prev { left: 6px; top: 50%; } .box .next { right: 6px; top: 50%; }
+
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+.facts { list-style: none; padding: 0; margin: 0; }
+.facts li { padding: 8px 0 8px 30px; position: relative; border-bottom: 1px solid #ffffff10; }
+.facts li::before { content: ""; position: absolute; left: 6px; top: 17px; width: 10px; height: 10px; background: var(--purple);
+  transform: rotate(45deg); }
+
+footer { text-align: center; padding: 40px 20px 50px; color: var(--dim); font-size: 15px; border-top: 2px solid var(--line); }
+footer a.studio { display: inline-block; margin: 0 0 14px; opacity: .85; }
+footer a.studio:hover { opacity: 1; }
+footer a.studio img { width: 150px; display: block; }
+footer a { margin: 0 8px; }
+@media (max-width: 760px) {
+  .top nav a:not(.lang) { display: none; }
+  .two { grid-template-columns: 1fr; }
+  section { padding: 54px 0; }
+  .feats { grid-template-columns: 1fr; }
+  .classes { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .cls { min-width: 0; overflow: hidden; padding: 12px 6px 14px; }
+  .cls .stage { zoom: .45; }
+  .gallery { grid-template-columns: 1fr 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { .hero .bg { animation: none; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="#">Mythic Loot</a><nav><a href="#about">Oyun</a><a href="#classes">Sınıflar</a><a href="#regions">Bölgeler</a><a href="#gallery">Görseller</a><a class="lang" href="index.html">English</a></nav></header>
+
+<section class="hero"><div class="bg px"></div>
+<div class="in"><img class="logo" src="logo.png" alt="Mythic Loot: Idle RPG"></div>
+<div class="in"><p class="tag">Her ganimetin efsanevi olabildiği piksel bir idle RPG.</p><p class="sub">Sen yokken de kahramanın savaşmaya devam eder.</p>
+<div class="btns"><span class="btn off">Yakında Google Play&#x27;de</span><a class="btn ghost" href="#about">Oyunu gör</a></div></div></section>
+
+<section id="about"><div class="wrap">
+<h2>Savaş. Topla. Tırman. Çevrimdışıyken bile.</h2><p class="lead">Mythic Loot, piksel piksel çizilmiş bir mobil idle RPG. Bir sınıf seç, kahramanını vahşi doğaya gönder ve ganimetle dolu bir çantaya geri dön. Her eşyanın statları kendine özgü, her bölgenin kendi boss&#x27;u var; tırmandıkça hazine nadirleşir.</p>
+<div class="feats"><div class="feat"><img class="px" loading="lazy" src="img/tr_warrior_z2_explore_f.webp" alt=""><div><h3>On bölge, yüz bölüm</h3><p>Gölge Ormanı&#x27;ndan Hiçlik Portalı&#x27;na. Her bölgenin on bölümü, kendi canavarları, havası, elit düşmanları ve yolu tutan bir boss&#x27;u var.</p></div></div><div class="feat"><img class="px" loading="lazy" src="img/tr_warrior_z2_dungeon_f.webp" alt=""><div><h3>Zindanlar ve boss&#x27;lar</h3><p>On canavarlık sürülerle savaş, sonra bölge boss&#x27;unun karşısına çık. Normal, Zor ve Kâbus&#x27;ta geçerek yıldız ve daha iyi sandıklar kazan.</p></div></div><div class="feat"><img class="px" loading="lazy" src="img/tr_warrior_z2_character_f.webp" alt=""><div><h3>Yedi nadirlikte ganimet</h3><p>Sıradan&#x27;dan İlahi&#x27;ye, rastgele stat ve efsunlarla. Ekipmanını +9&#x27;a kadar geliştir, silahın parlamaya başlasın.</p></div></div><div class="feat"><img class="px" loading="lazy" src="img/tr_warrior_z2_tower_f.webp" alt=""><div><h3>200 katlı kule</h3><p>Mor, Turuncu ve Mitik kulelere tırman; geliştirme parşömeni ve peri tozu kazan, kat sıralamasında diğer oyuncularla yarış.</p></div></div><div class="feat"><img class="px" loading="lazy" src="img/tr_warrior_z2_town_f.webp" alt=""><div><h3>Yönetilecek koca bir kasaba</h3><p>Demircide üret ve geliştir, madenci gönder, iksir demle, tavernada oyun oyna, paralı asker kirala, müzayedede ticaret yap.</p></div></div><div class="feat"><img class="px" loading="lazy" src="img/tr_warrior_z2_boss_f.webp" alt=""><div><h3>Asla yalnız değilsin</h3><p>Bir loncaya katıl, arkadaşlarınla baskın boss&#x27;larına gir, arenada diğer oyuncuların kahramanlarıyla düello yap ve 100. seviyeden sonra sonsuz Hiçlik Yarığı&#x27;na dal.</p></div></div></div></div></section>
+
+<section id="classes" class="alt"><div class="wrap">
+<h2>Altı sınıf</h2><p class="lead">Her sınıfın kendi becerileri, kaynağı ve yetenek kolları var. Kuşandığın eşya kahramanının üstünde görünür.</p>
+<div class="classes"><div class="cls"><div class="stage"><div class="fig px" style="width:285px;height:243px;background-image:url(img/class_warrior.png)"></div></div><h3>Savaşçı</h3><p>Öfke, ağır darbeler ve iki elli silahlar.</p></div><div class="cls"><div class="stage"><div class="fig px" style="width:285px;height:243px;background-image:url(img/class_paladin.png)"></div></div><h3>Paladin</h3><p>Kalkan, kutsal güç ve ayakta kalmak.</p></div><div class="cls"><div class="stage"><div class="fig px" style="width:285px;height:243px;background-image:url(img/class_rogue.png)"></div></div><h3>Hırsız</h3><p>Hançerler, enerji ve hızlı kritik vuruşlar.</p></div><div class="cls"><div class="stage"><div class="fig px" style="width:285px;height:243px;background-image:url(img/class_hunter.png)"></div></div><h3>Avcı</h3><p>Güvenli mesafeden yay ve arbalet.</p></div><div class="cls"><div class="stage"><div class="fig px" style="width:285px;height:243px;background-image:url(img/class_mage.png)"></div></div><h3>Büyücü</h3><p>Ateş, buz ve şimşek.</p></div><div class="cls"><div class="stage"><div class="fig px" style="width:285px;height:243px;background-image:url(img/class_priest.png)"></div></div><h3>Rahip</h3><p>Şifa, ışık ve kutsal öfke.</p></div></div></div></section>
+
+<section id="regions"><div class="wrap">
+<h2>Fethedilecek on bölge</h2><p class="lead">Her bölge bir öncekinden zor; kendi canavarları, elementi ve boss&#x27;u var.</p>
+<div class="zones"><div class="zone"><img class="px" loading="lazy" src="img/zone_0.webp" alt=""><span><b>1</b>Gölge Ormanı</span></div><div class="zone"><img class="px" loading="lazy" src="img/zone_1.webp" alt=""><span><b>2</b>Sisli Bataklık</span></div><div class="zone"><img class="px" loading="lazy" src="img/zone_2.webp" alt=""><span><b>3</b>Kemikli Çöl</span></div><div class="zone"><img class="px" loading="lazy" src="img/zone_3.webp" alt=""><span><b>4</b>Karlı Dağlar</span></div><div class="zone"><img class="px" loading="lazy" src="img/zone_4.webp" alt=""><span><b>5</b>Lav Mağaraları</span></div><div class="zone"><img class="px" loading="lazy" src="img/zone_5.webp" alt=""><span><b>6</b>Ruin Şehir</span></div><div class="zone"><img class="px" loading="lazy" src="img/zone_6.webp" alt=""><span><b>7</b>Karanlık Orman</span></div><div class="zone"><img class="px" loading="lazy" src="img/zone_7.webp" alt=""><span><b>8</b>Fırtına Adası</span></div><div class="zone"><img class="px" loading="lazy" src="img/zone_8.webp" alt=""><span><b>9</b>Kristal Mağarası</span></div><div class="zone"><img class="px" loading="lazy" src="img/zone_9.webp" alt=""><span><b>10</b>Hiçlik Portalı</span></div></div></div></section>
+
+<section id="gallery" class="alt"><div class="wrap">
+<h2>Oyundan görüntüler</h2><div class="gallery"><a href="img/tr_warrior_z2_explore.webp" data-cap="Ganimetle dolu bir çantayla keşif"><img class="px" loading="lazy" src="img/tr_warrior_z2_explore_k.webp" alt="Ganimetle dolu bir çantayla keşif"></a><a href="img/tr_warrior_z2_boss.webp" data-cap="Bir bölge boss&#x27;u"><img class="px" loading="lazy" src="img/tr_warrior_z2_boss_k.webp" alt="Bir bölge boss&#x27;u"></a><a href="img/tr_priest_z9_explore2.webp" data-cap="Canavarlar sana gelir"><img class="px" loading="lazy" src="img/tr_priest_z9_explore2_k.webp" alt="Canavarlar sana gelir"></a><a href="img/tr_warrior_z2_character.webp" data-cap="Geliştirilmiş, parlayan ekipman"><img class="px" loading="lazy" src="img/tr_warrior_z2_character_k.webp" alt="Geliştirilmiş, parlayan ekipman"></a><a href="img/tr_warrior_z2_dungeon.webp" data-cap="Bir zindan sürüsü"><img class="px" loading="lazy" src="img/tr_warrior_z2_dungeon_k.webp" alt="Bir zindan sürüsü"></a><a href="img/tr_mage_z5_character.webp" data-cap="Geliştirilmiş, parlayan ekipman"><img class="px" loading="lazy" src="img/tr_mage_z5_character_k.webp" alt="Geliştirilmiş, parlayan ekipman"></a><a href="img/tr_warrior_z2_town.webp" data-cap="Kasaba haritası"><img class="px" loading="lazy" src="img/tr_warrior_z2_town_k.webp" alt="Kasaba haritası"></a><a href="img/tr_hunter_z7_explore.webp" data-cap="Ganimetle dolu bir çantayla keşif"><img class="px" loading="lazy" src="img/tr_hunter_z7_explore_k.webp" alt="Ganimetle dolu bir çantayla keşif"></a><a href="img/tr_warrior_z2_tower.webp" data-cap="200 katlı kule"><img class="px" loading="lazy" src="img/tr_warrior_z2_tower_k.webp" alt="200 katlı kule"></a><a href="img/tr_priest_z9_explore.webp" data-cap="Ganimetle dolu bir çantayla keşif"><img class="px" loading="lazy" src="img/tr_priest_z9_explore_k.webp" alt="Ganimetle dolu bir çantayla keşif"></a></div></div></section>
+
+<section><div class="wrap two">
+<div><h2>Bir bakışta</h2><ul class="facts"><li>100 seviye, altı sınıf, on bölge</li><li>Yedi nadirlik, +9&#x27;a kadar geliştirme, dört element</li><li>Üç kademeli 200 katlı kule ve sonsuz Hiçlik Yarığı</li><li>Loncalar, ortak baskınlar, arena düelloları ve müzayede</li><li>Kuluçkadan çıkarıp besleyip geliştireceğin yoldaşlar</li><li>Çevrimdışı ilerleme ve bulut kayıt</li><li>Türkçe, İngilizce, Almanca ve İspanyolca</li></ul></div>
+<div><h2>Şu an nerede</h2><p class="lead">Mythic Loot, Google Play&#x27;de kapalı testte ve App Store&#x27;a da geliyor. Ücretsizdir; reklamlar isteğe bağlıdır ve yalnızca sen izlemeyi seçersen ödül verir.</p><div class="btns" style="justify-content:flex-start"><span class="btn off">Yakında Google Play&#x27;de</span></div></div>
+</div></section>
+
+<footer><a class="studio" href="https://keepopgames.com/"><img src="keepop_light.png" alt="keepop game studio"></a>
+<a href="privacy.html">Gizlilik Politikası</a><a href="account-deletion.html">Hesap silme</a><br>© 2026 keepopgames · Mythic Loot: Idle RPG</footer>
+
+<div class="box" role="dialog"><button class="x" aria-label="Kapat">×</button><button class="prev" aria-label="&lt;">‹</button>
+<img class="px" alt=""><p></p><button class="next" aria-label="&gt;">›</button></div>
+<script>(() => {
+const bar = document.querySelector('.top');
+addEventListener('scroll', () => bar.classList.toggle('solid', scrollY > 60), {passive: true});
+const links = [...document.querySelectorAll('.gallery a')];
+const box = document.querySelector('.box'), bi = box.querySelector('img'), bp = box.querySelector('p');
+let at = 0;
+function show(i) { at = (i + links.length) % links.length; bi.src = links[at].href; bi.alt = bp.textContent = links[at].dataset.cap;
+  box.classList.add('on'); }
+links.forEach((a, i) => a.addEventListener('click', e => { e.preventDefault(); show(i); }));
+box.querySelector('.x').onclick = () => box.classList.remove('on');
+box.querySelector('.prev').onclick = e => { e.stopPropagation(); show(at - 1); };
+box.querySelector('.next').onclick = e => { e.stopPropagation(); show(at + 1); };
+box.addEventListener('click', e => { if (e.target === box) box.classList.remove('on'); });
+addEventListener('keydown', e => { if (!box.classList.contains('on')) return;
+  if (e.key === 'Escape') box.classList.remove('on'); if (e.key === 'ArrowLeft') show(at - 1); if (e.key === 'ArrowRight') show(at + 1); });
+const io = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('go', e.isIntersecting)), {threshold: .4});
+document.querySelectorAll('.cls').forEach(c => io.observe(c));
+})();
+</script>
+</body>
+</html>
