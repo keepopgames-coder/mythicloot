@@ -58,8 +58,14 @@ section.alt { background: var(--bg2); }
   box-shadow: 0 4px 0 #6b4a1c, 0 8px 18px #0008; transition: transform .12s; }
 .btn:hover { transform: translateY(-2px); }
 .btn.ghost { background: #261d15d9; color: var(--ink); border-color: var(--line); box-shadow: 0 4px 0 #2d2117; }
-.btn.off { cursor: default; opacity: .92; }
-.btn.off:hover { transform: none; }
+.store { display: inline-flex; align-items: center; gap: 10px; height: 58px; padding: 0 18px 0 14px; min-width: 196px;
+  background: #000; color: #fff; border: 1.5px solid #a6a6a6; border-radius: 10px; text-decoration: none; text-align: left;
+  font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; box-shadow: 0 8px 18px #0008; cursor: default; }
+.store svg { width: 28px; height: 30px; flex: none; }
+.store span { display: flex; flex-direction: column; line-height: 1.05; }
+.store small { font-size: 11px; letter-spacing: .3px; text-transform: uppercase; }
+.store b { font-size: 23px; font-weight: 600; letter-spacing: -.2px; white-space: nowrap; }
+.btns .btn.ghost { align-self: center; }
 
 .feats { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 22px; margin-top: 30px; }
 .feat { background: var(--card); border: 2px solid var(--line); border-radius: 6px; overflow: hidden;
@@ -129,7 +135,7 @@ footer a { margin: 0 8px; }
 <section class="hero"><div class="bg px"></div>
 <div class="in"><img class="logo" src="logo.png" alt="Mythic Loot: Idle RPG"></div>
 <div class="in"><p class="tag">Her ganimetin efsanevi olabildiği piksel bir idle RPG.</p><p class="sub">Sen yokken de kahramanın savaşmaya devam eder.</p>
-<div class="btns"><span class="btn off">Yakında Google Play&#x27;de</span><a class="btn ghost" href="#about">Oyunu gör</a></div></div></section>
+<div class="btns"><span class="store" aria-label="Yakında Google Play&#x27;de"><svg viewBox="0 0 24 26" aria-hidden="true"><path fill="#00c3ff" d="M1.2.6 13.3 12.7 1.2 24.8C.8 24.5.5 24 .5 23.3V2.1C.5 1.4.8.9 1.2.6Z"/><path fill="#00e676" d="M1.2.6C1.7.2 2.4.2 3.1.6l14.3 8.1-4.1 4Z"/><path fill="#ff3d47" d="m1.2 24.8 12.1-12.1 4.1 4-14.3 8.1c-.7.4-1.4.4-1.9 0Z"/><path fill="#ffd400" d="m17.4 8.7 4.6 2.6c1.3.7 1.3 2.1 0 2.8l-4.6 2.6-4.1-4Z"/></svg><span><small>Yakında</small><b>Google Play&#x27;de</b></span></span><span class="store" aria-label="Yakında App Store&#x27;da"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span><small>Yakında</small><b>App Store&#x27;da</b></span></span><a class="btn ghost" href="#about">Oyunu gör</a></div></div></section>
 
 <section id="about"><div class="wrap">
 <h2>Savaş. Topla. Tırman. Çevrimdışıyken bile.</h2><p class="lead">Mythic Loot, piksel piksel çizilmiş bir mobil idle RPG. Bir sınıf seç, kahramanını vahşi doğaya gönder ve ganimetle dolu bir çantaya geri dön. Her eşyanın statları kendine özgü, her bölgenin kendi boss&#x27;u var; tırmandıkça hazine nadirleşir.</p>
@@ -148,7 +154,7 @@ footer a { margin: 0 8px; }
 
 <section><div class="wrap two">
 <div><h2>Bir bakışta</h2><ul class="facts"><li>100 seviye, altı sınıf, on bölge</li><li>Yedi nadirlik, +9&#x27;a kadar geliştirme, dört element</li><li>Üç kademeli 200 katlı kule ve sonsuz Hiçlik Yarığı</li><li>Loncalar, ortak baskınlar, arena düelloları ve müzayede</li><li>Kuluçkadan çıkarıp besleyip geliştireceğin yoldaşlar</li><li>Çevrimdışı ilerleme ve bulut kayıt</li><li>Türkçe, İngilizce, Almanca ve İspanyolca</li></ul></div>
-<div><h2>Şu an nerede</h2><p class="lead">Mythic Loot, Google Play&#x27;de kapalı testte ve App Store&#x27;a da geliyor. Ücretsizdir; reklamlar isteğe bağlıdır ve yalnızca sen izlemeyi seçersen ödül verir.</p><div class="btns" style="justify-content:flex-start"><span class="btn off">Yakında Google Play&#x27;de</span></div></div>
+<div><h2>Şu an nerede</h2><p class="lead">Mythic Loot, Google Play&#x27;de kapalı testte ve App Store&#x27;a da geliyor. Ücretsizdir; reklamlar isteğe bağlıdır ve yalnızca sen izlemeyi seçersen ödül verir.</p><div class="btns" style="justify-content:flex-start"><span class="store" aria-label="Yakında Google Play&#x27;de"><svg viewBox="0 0 24 26" aria-hidden="true"><path fill="#00c3ff" d="M1.2.6 13.3 12.7 1.2 24.8C.8 24.5.5 24 .5 23.3V2.1C.5 1.4.8.9 1.2.6Z"/><path fill="#00e676" d="M1.2.6C1.7.2 2.4.2 3.1.6l14.3 8.1-4.1 4Z"/><path fill="#ff3d47" d="m1.2 24.8 12.1-12.1 4.1 4-14.3 8.1c-.7.4-1.4.4-1.9 0Z"/><path fill="#ffd400" d="m17.4 8.7 4.6 2.6c1.3.7 1.3 2.1 0 2.8l-4.6 2.6-4.1-4Z"/></svg><span><small>Yakında</small><b>Google Play&#x27;de</b></span></span><span class="store" aria-label="Yakında App Store&#x27;da"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span><small>Yakında</small><b>App Store&#x27;da</b></span></span></div></div>
 </div></section>
 
 <footer><a class="studio" href="https://keepopgames.com/"><img src="keepop_light.png" alt="keepop game studio"></a>
