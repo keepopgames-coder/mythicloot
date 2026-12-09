@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mythic Loot: Idle RPG — Gizlilik Politikası</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.65;
+         max-width: 760px; margin: 0 auto; padding: 24px 18px 80px; color: #222; background: #fff; }
+  h1 { font-size: 1.6rem; margin-bottom: .2em; }
+  h2 { font-size: 1.15rem; margin-top: 2em; border-bottom: 1px solid #ddd; padding-bottom: .3em; }
+  code { background: #f3f3f3; padding: 1px 5px; border-radius: 3px; font-size: .92em; }
+  table { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: .95rem; }
+  th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f7f7f7; }
+  .meta { color: #666; font-size: .9rem; }
+  .box { background: #fff8e6; border-left: 4px solid #e0a800; padding: 12px 16px; margin: 1.2em 0; }
+  hr { margin: 3em 0; border: 0; border-top: 2px solid #eee; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #16130f; color: #e8e2d8; }
+    th { background: #241f19; } th, td { border-color: #3a332a; }
+    code { background: #241f19; } h2 { border-color: #3a332a; }
+    .box { background: #2a2113; border-left-color: #c8952a; }
+    hr { border-top-color: #3a332a; }
+  }
+</style>
+<body>
+
+<h1>Gizlilik Politikası</h1>
+<p class="meta">Mythic Loot: Idle RPG · Son güncelleme: 9 Aralık 2026</p>
+
+<div class="box">
+  <strong>Özet:</strong> Verilerinizi satmayız. Hesabınızı, oyun ilerlemenizi ve çok oyunculu
+  özellikleri çalıştırmak için gereken veriyi toplarız. Oyunu iyileştirmek için kişisel bilgi
+  içermeyen oyun içi olay istatistikleri tutarız (Ayarlar'dan kapatabilirsiniz). Yalnızca
+  <em>sizin izlemeyi seçtiğiniz</em> ödüllü reklamlar için Google AdMob kullanılır.
+</div>
+
+<h2>1. Toplanan veriler</h2>
+<table>
+  <tr><th>Veri</th><th>Neden</th></tr>
+  <tr><td>E-posta adresi</td><td>Hesap oluşturma, giriş ve şifre sıfırlama. Google ile girişte e-posta adresiniz Google'dan alınır.</td></tr>
+  <tr><td>Şifre</td><td>Kimlik doğrulama sağlayıcımızda (Supabase) yalnızca şifrelenmiş (hash) olarak saklanır. Şifrenizi hiçbir zaman düz metin olarak görmeyiz.</td></tr>
+  <tr><td>Oyun kayıtları (karakterler, seviye, envanter, ilerleme)</td><td>Cihaz değiştirdiğinizde ilerlemenizin kaybolmaması için buluta yedeklenir.</td></tr>
+  <tr><td>Oyuncu profili: görünen ad (İsim#ABCD), sınıf, görünüm, seviye, eşya puanı, unvan, rekorlar (kule, Hiçlik Yarığı), arena derecesi, dostluk puanı</td><td>Sıralamalar, arkadaş listesi, lonca, arena ve co-op özellikleri.</td></tr>
+  <tr><td>Karakter yapılandırması ("gölge" veri: kuşanım ve yetenekler)</td><td>Diğer oyuncuların arena, lonca savaşı ve co-op boss'ta karakterinizin yapay zekâ kontrollü bir kopyasıyla karşılaşabilmesi için.</td></tr>
+  <tr><td>Arena maç kayıtları (iki tarafın maç anındaki karakter yapılandırması ve sonuç)</td><td>Derece hesabı, rövanş ve hile tespiti (maçların sonradan yeniden oynatılarak doğrulanması).</td></tr>
+  <tr><td>Arkadaşlık ilişkileri, lonca üyeliği, lonca sohbet mesajları, müzayede ilanları</td><td>İlgili çok oyunculu özelliklerin çalışması.</td></tr>
+  <tr><td>Cihaz tanımlayıcısı (uygulamanın kendi ürettiği rastgele kimlik)</td><td>Aynı hesabın aynı anda tek cihazda açık olmasını sağlamak (kayıt kaybını önler). Reklam kimliği değildir.</td></tr>
+  <tr><td>Oyun içi olay istatistikleri (ör. oturum başlangıcı/süresi, seviye atlama, açılan ekran, zindan sonucu, ödüllü reklam izlendi mi), rastgele kurulum ve oturum kimliği, uygulama sürümü, platform</td><td>Oyuncuların nerede zorlandığını ve oyunu nerede bıraktığını anlayıp oyunu iyileştirmek. Ad, e-posta, sohbet veya serbest metin <strong>içermez</strong>. Ayarlar → Hesap bölümünden kapatabilirsiniz; kapalıyken hiçbir olay gönderilmez.</td></tr>
+</table>
+<p><strong>Toplamadıklarımız:</strong> konum, rehber/kişiler, telefon numarası, fotoğraflar,
+mikrofon/kamera kaydı, cihazdaki diğer uygulamaların listesi. Biz reklam kimliğinizi toplamayız
+(reklam ortağımızın topladıkları için bkz. madde 3).</p>
+
+<h2>2. Verilerin nerede saklandığı</h2>
+<p>Hesap ve oyun verileri altyapı sağlayıcımız <strong>Supabase</strong> (PostgreSQL veritabanı)
+üzerinde saklanır. Veriler aktarım sırasında HTTPS/TLS ile şifrelenir. Oyun kayıtlarının bir
+kopyası ayrıca kendi cihazınızda tutulur.</p>
+
+<h2>3. Reklamlar (Google AdMob)</h2>
+<p>Oyunda zorunlu reklam yoktur. Yalnızca sizin seçerek izlediğiniz <strong>ödüllü reklamlar</strong>
+(ör. ölünce yeniden doğma, çevrimdışı kazancı ikiye katlama, ücretsiz sandık) vardır. Bu reklamlar
+Google AdMob tarafından sunulur. AdMob; reklam göstermek, ölçmek ve kötüye kullanımı önlemek için
+cihazınızın reklam kimliğini, IP adresini ve cihaz bilgilerini toplayabilir. Bu veriyi biz değil
+Google işler: <a href="https://policies.google.com/technologies/partner-sites">Google iş ortağı
+sitelerinde ve uygulamalarında verileri nasıl kullanır</a>.</p>
+<p>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de reklamlar başlamadan önce izin formu
+gösterilir; tercihlerinizi istediğiniz zaman <strong>Ayarlar → Reklam gizlilik seçenekleri</strong>
+bölümünden değiştirebilirsiniz. Reklam kimliğinizi cihaz ayarlarınızdan sıfırlayabilir veya
+silebilirsiniz.</p>
+
+<h2>4. Verilerin paylaşılması</h2>
+<p>Verilerinizi satmıyoruz. Yalnızca şu durumlarda paylaşılır:</p>
+<ul>
+  <li><strong>Diğer oyuncular:</strong> görünen adınız, sınıfınız, görünümünüz, seviyeniz, eşya puanınız,
+      unvanınız, rekorlarınız ve karakter yapılandırmanız; sıralamalar, arkadaş listesi, lonca, arena
+      ve co-op özelliklerinde diğer oyunculara görünür. Lonca sohbet mesajlarınızı lonca üyeleri görür.</li>
+  <li><strong>Hizmet sağlayıcılar:</strong> Supabase (veri barındırma), Google (Google ile giriş,
+      Google Play Games ve AdMob reklamları), Apple (Apple ile giriş, iOS'ta). Bu sağlayıcılar
+      veriyi yalnızca ilgili hizmeti sunmak için işler.</li>
+  <li><strong>Yasal zorunluluk:</strong> geçerli bir yasal talep olması hâlinde.</li>
+</ul>
+
+<h2>5. Satın almalar</h2>
+<p>Şu an oyunda gerçek parayla satın alma yoktur. Eklenirse ödemeler Google Play veya App Store
+üzerinden işlenir; kart bilgileriniz bize hiçbir zaman ulaşmaz.</p>
+
+<h2>6. Bildirimler</h2>
+<p>Oyun, cihazınızda yerel bildirimler planlayabilir (örneğin çantanız dolduğunda veya bir etkinlik
+başladığında). Bu bildirimler tamamen cihazınızda üretilir; sunucuya veri gönderilmez. Bildirim
+iznini istediğiniz zaman cihaz ayarlarından kapatabilirsiniz.</p>
+
+<h2>7. Veri saklama süresi ve silme</h2>
+<p>Verileriniz hesabınız var olduğu sürece saklanır. Oyun içi olay istatistikleri en fazla
+180 gün saklanır. Hesabınızı sildiğinizde bulut kayıtlarınız, profiliniz ve karakterleriniz,
+arena maç kayıtlarınız, arkadaşlık kayıtlarınız, lonca üyeliğiniz ve mesajlarınız, müzayede
+ilanlarınız ve olay istatistikleriniz <strong>kalıcı olarak silinir</strong>. Bu işlem geri alınamaz.</p>
+<p><strong>Hesabınızı nasıl silersiniz:</strong></p>
+<ul>
+  <li><strong>Uygulama içinden:</strong> Ayarlar → Hesap ve Bulut Kayıt → Hesabımı Sil.</li>
+  <li><strong>Uygulamaya erişemiyorsanız:</strong> <a href="https://mythicloot.keepopgames.com/account-deletion.html">hesap silme talep sayfamızı</a> kullanın.</li>
+</ul>
+<p>Cihazınızda yerel olarak duran oyun kayıtları sizde kalır; bunları oyunun karakter seçme
+ekranından veya uygulamayı kaldırarak silebilirsiniz.</p>
+
+<h2>8. Çocukların gizliliği</h2>
+<p>Bu oyun 13 yaşın altındaki çocuklara yönelik değildir ve bilerek onlardan kişisel veri
+toplamayız. Çocuğunuzun bize veri sağladığını düşünüyorsanız aşağıdaki adresten bize ulaşın;
+veriyi sileriz.</p>
+
+<h2>9. Haklarınız</h2>
+<p>Yürürlükteki mevzuat (KVKK / GDPR) kapsamında verilerinize erişme, düzeltilmesini veya
+silinmesini isteme ve işlemeye itiraz etme hakkına sahipsiniz. Talepleriniz için aşağıdaki
+adresten bize ulaşabilirsiniz.</p>
+
+<h2>10. Bu politikadaki değişiklikler</h2>
+<p>Bu politikayı güncellersek bu sayfadaki "Son güncelleme" tarihini değiştiririz. Önemli
+değişiklikleri uygulama içinde de duyururuz.</p>
+
+<h2>11. İletişim</h2>
+<p>Sorularınız ve veri talepleriniz için: <strong><!--email_off-->mythic.loot.game@gmail.com<!--/email_off--></strong></p>
+
+<hr>
+
+<h1 lang="en">Privacy Policy (English)</h1>
+<div lang="en">
+<p class="meta">Mythic Loot: Idle RPG · Last updated: 9 December 2026</p>
+
+<div class="box">
+  <strong>Summary:</strong> We never sell your data. We collect what is needed to run your account,
+  save your progress and power the multiplayer features. To improve the game we record gameplay
+  event statistics that contain no personal details (you can turn this off in Settings). Google
+  AdMob is used only for rewarded ads <em>that you choose to watch</em>.
+</div>
+
+<h2>Data we collect</h2>
+<ul>
+  <li><strong>Email address</strong> — account creation, sign-in, password reset. With Google sign-in, your email comes from Google.</li>
+  <li><strong>Password</strong> — stored only as a salted hash by our auth provider (Supabase). We never see it in plain text.</li>
+  <li><strong>Game saves</strong> (characters, level, inventory, progress) — backed up so you don't lose progress when changing devices.</li>
+  <li><strong>Player profile</strong>: display name (Name#ABCD), class, appearance, level, gear score, title, records (tower, Void Rift), arena rating, friendship points — leaderboards, friends, guilds, arena and co-op.</li>
+  <li><strong>Character build</strong> ("shadow" data: gear and skills) — so other players can face an AI-controlled copy of your character in arena, guild wars and co-op bosses.</li>
+  <li><strong>Arena match records</strong> (both sides' builds at match time and the result) — rating, revenge matches and cheat detection (matches can be replayed to verify them).</li>
+  <li><strong>Friendships, guild membership, guild chat messages, auction listings</strong> — to operate those multiplayer features.</li>
+  <li><strong>A random device identifier generated by the app</strong> — to keep one account signed in on one device at a time (prevents save loss). Not an advertising identifier.</li>
+  <li><strong>Gameplay event statistics</strong> (e.g. session start/length, level-ups, screens opened, dungeon results, whether a rewarded ad was watched), a random install and session ID, app version and platform — to understand where players struggle or stop playing. They contain <strong>no</strong> names, emails, chat or free text. You can turn them off in Settings → Account; when off, no events are sent.</li>
+</ul>
+<p><strong>We do not collect:</strong> location, contacts, phone number, photos, microphone or camera
+data, or installed-app lists. We do not collect your advertising ID ourselves (see Ads below for
+what our ad partner collects).</p>
+
+<h2>Storage</h2>
+<p>Data is stored on <strong>Supabase</strong> (PostgreSQL) and transmitted over HTTPS/TLS. A copy of
+your game saves is also kept on your device.</p>
+
+<h2>Ads (Google AdMob)</h2>
+<p>There are no forced ads. The game only offers <strong>rewarded ads that you choose to watch</strong>
+(e.g. revive after death, double offline earnings, a free chest). These ads are served by Google
+AdMob, which may collect your device's advertising ID, IP address and device information to show
+and measure ads and to prevent fraud. Google processes this data, not us — see
+<a href="https://policies.google.com/technologies/partner-sites">How Google uses information from
+sites or apps that use its services</a>.</p>
+<p>In the EEA, the UK and Switzerland a consent form is shown before any ads; you can change your
+choices at any time in <strong>Settings → Ad privacy options</strong>. You can reset or delete your
+advertising ID in your device settings.</p>
+
+<h2>Sharing</h2>
+<ul>
+  <li><strong>Other players:</strong> your display name, class, appearance, level, gear score, title,
+      records and character build are visible through leaderboards, friends, guild, arena and co-op
+      features. Guild members can read your guild chat messages.</li>
+  <li><strong>Service providers:</strong> Supabase (hosting), Google (Google sign-in, Google Play Games
+      and AdMob ads), Apple (Sign in with Apple on iOS) — only to provide those services.</li>
+  <li><strong>Legal requirements:</strong> when there is a valid legal request.</li>
+</ul>
+<p>We do not sell your data.</p>
+
+<h2>Purchases</h2>
+<p>There are currently no real-money purchases in the game. If they are added, payments will be
+handled by Google Play or the App Store; your card details never reach us.</p>
+
+<h2>Local notifications</h2>
+<p>The game may schedule local notifications on your device (e.g. when your bag is full or an
+event starts). They are generated entirely on-device and send no data to any server. You can
+disable them in your device settings.</p>
+
+<h2>Retention and deletion</h2>
+<p>Data is kept while your account exists. Gameplay event statistics are kept for at most 180 days.
+Deleting your account permanently removes your cloud saves, profile and characters, arena match
+records, friendships, guild membership and messages, auction listings and event statistics.
+This cannot be undone.</p>
+<ul>
+  <li><strong>In the app:</strong> Settings → Account &amp; Cloud Save → Delete My Account.</li>
+  <li><strong>Without the app:</strong> use our <a href="https://mythicloot.keepopgames.com/account-deletion.html">account deletion request page</a>.</li>
+</ul>
+
+<h2>Children</h2>
+<p>This game is not directed at children under 13 and we do not knowingly collect their personal
+data. Contact us if you believe your child has provided us data and we will delete it.</p>
+
+<h2>Your rights</h2>
+<p>Under applicable law (GDPR / KVKK) you may request access to, correction of or deletion of your
+data, and object to its processing. Contact us at the address below.</p>
+
+<h2>Changes</h2>
+<p>If we update this policy we change the "Last updated" date on this page and announce
+significant changes in the app.</p>
+
+<h2>Contact</h2>
+<p><strong><!--email_off-->mythic.loot.game@gmail.com<!--/email_off--></strong></p>
+</div>
+
+</body>
+</html>
